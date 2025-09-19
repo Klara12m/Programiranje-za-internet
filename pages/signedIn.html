@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTO Manager</title>
+    <link rel="stylesheet" type="text/css" href="../styles/style.css" />
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <script src="../scripts/signOut.js" defer></script>
+    <script src="../scripts/PTOs.js" defer></script>
+
+</head>
+<body>
+    <header>
+        <div id="header-links-container">
+            <h1>Pto Manager</h1>
+            <button id="sign-out-button"> Sign Out</button>
+        </div>
+    </header>
+    <main>
+        
+        <div class="employees-container">
+
+            <select id="optionsList">
+                <option value="Employee-1">Employee 1</option>
+                <option value="Employee-2">Employee 2</option>
+                <option value="Employee-3">Employee 3</option> 
+                <option value="Employee-4">Employee 4</option>
+                <option value="Employee-5">Employee 5</option>
+                <option value="Employee-6">Employee 6</option>
+                <option value="Employee-7">Employee 7</option>
+                <option value="Employee-8">Employee 8</option>
+                <option value="Employee-9">Employee 9</option>
+                <option value="Employee-10">Employee 10</option>
+              </select>
+
+            <!-- CALENDAR -->
+            <div class="calendar-container">
+                <div class="header">
+                    <i class="fa fa-chevron-left" id="prev-month"></i>
+                    <h2 id="month-year"></h2>
+                    <i class="fa fa-chevron-right" id="next-month"></i>
+                </div>
+                <div class="days" id="calendar-days"></div>
+            </div>
+            <!-- CALENDAR -->
+            <button id="add-new-pto-button">Add new PTO</button>
+            <div class="Employee" id="Employee-1">
+
+                <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        <div class="pto-card" style="background-image: url('../images/winter.jpg');">
+                            <i class="fa fa-times x-icon"></i>
+                            <h1>3/4/2024</h1>
+                        </div>
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-2">
+                <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                       
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-3">
+                 <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-4">
+                 <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-5">
+                <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-6">
+                 <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-7">
+                <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-8">
+                  <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-9">
+                <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="Employee" id="Employee-10">
+                  <div class="pto">
+                    <div class="past-pto">
+                        <h1>Past PTO</h1>
+                        
+                    </div>
+                    <div class="current-pto">
+                        <h1>Current PTO</h1>
+                        
+                    </div>
+                    <div class="upcoming-pto">
+                        <h1>Upcoming PTO</h1>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
